@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title>Home | ARCR Interiors</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="ARCR Interiors" name="keywords">
+    <meta content="ARCR Interiors" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet"> 
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+
+
+<style>
+    
+    /* Reset body and html margin/padding */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Body padding to account for fixed navbar */
+body {
+  padding-top: 100px !important;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 120px !important;
+  }
+}
+
+/* Carousel styles */
+.carousel-inner {
+  height: 70vh;
+  position: relative;
+  overflow: hidden;
+  background-color: black;
+}
+
+.carousel-item {
+  height: 100%;
+  position: relative;
+}
+
+.carousel-item img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  position: relative !important;
+  z-index: 0;
+}
+
+/* Responsive heights */
+@media (max-width: 1024px) {
+  .carousel-inner {
+    height: 400px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-inner {
+    height: 300px !important;
+  }
+}
+
+@media (max-width: 425px) {
+  .carousel-inner {
+    height: 200px !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .carousel-inner {
+    height: 180px !important;
+  }
+}
+
+@media (max-width: 320px) {
+  .carousel-inner {
+    height: 160px !important;
+  }
+}
+
+/* Carousel caption responsive */
+.carousel-caption {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  bottom: auto !important;
+  position: absolute;
+  text-align: center;
+  padding: 1rem;
+  z-index: 1;
+}
+
+.carousel-caption h3,
+.carousel-caption h4,
+.carousel-caption .display-3 {
+  font-size: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .carousel-caption h3,
+  .carousel-caption h4,
+  .carousel-caption .display-3 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-caption h3,
+  .carousel-caption h4,
+  .carousel-caption .display-3 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .carousel-caption h3,
+  .carousel-caption h4,
+  .carousel-caption .display-3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .carousel-caption h3,
+  .carousel-caption h4,
+  .carousel-caption .display-3 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .carousel-caption h3,
+  .carousel-caption h4,
+  .carousel-caption .display-3 {
+    font-size: 0.95rem;
+  }
+}
+
+
+/* Base (mobile-first) */
+
+
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 1);
+}
+
+.carousel-caption h1 {
+  font-size: 1.5rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.carousel-caption p {
+  font-size: 1rem;
+  color: #f0f0f0;
+}
+
+/* Small devices (≥576px) */
+@media (min-width: 576px) {
+  .carousel-caption h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Medium devices (≥768px) */
+@media (min-width: 768px) {
+  .carousel-caption {
+    padding: 2rem;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2.5rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1.3rem;
+  }
+}
+
+/* Large devices (≥992px) */
+@media (min-width: 992px) {
+  .carousel-caption h1 {
+    font-size: 3rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1.5rem;
+  }
+}
+
+/* Extra large (≥1200px) */
+@media (min-width: 1200px) {
+  .carousel-caption h1 {
+    font-size: 3.5rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1.7rem;
+  }
+}
+
+
+
+/* Sidebar behavior only for small screens */
+@media (max-width: 991.98px) {
+  #navbarCollapse {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 260px;
+    background: #252531;
+    padding-top: 48px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 1050;
+  }
+  #navbarCollapse.show {
+    transform: translateX(0);
+  }
+  #navbarCollapse .navbar-nav {
+    flex-direction: column;
+  }
+  #navbarCollapse .nav-link {
+    color:  #fff !important;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+}
+#navbarCollapse .sidebar-header {
+    background: #252531; /* match your navbar background */
+}
+
+#navbarCollapse .close {
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: #fff;
+    cursor: pointer;
+}
+/* Sidebar links default */
+#navbarCollapse .nav-link {
+    color: #e9ecef; /* black for inactive links */
+    font-weight: bold;
+}
+
+/* Active link */
+#navbarCollapse .nav-link.active {
+    color: #dfb163 !important; /* green color */
+}
+
+/* Hover effect */
+#navbarCollapse .nav-link:hover {
+    color: #dfb163;
+}
+
+
+</style>
+
+
+</head>
+
+<body>
+  
+<div class="container-fluid position-relative nav-bar p-0">
+  <div class="container-fluid position-relative p-0 m-0" style="z-index: 9;">
+    <nav class="navbar navbar-expand-lg bg-secondary navbar-dark fixed-top py-3 py-lg-0 px-3 px-lg-5">
+      <a href="#" class="navbar-brand d-flex align-items-center" style="height: 100px;">
+        <img src="img/arcrlogo.png" alt="ARCR Interiors Logo" class="w-100 img-fluid" style="max-height: 150%; width: auto; object-fit: contain;">
+      </a>
+      <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between px-3" id="navbarCollapse">
+        <!-- Sidebar Header: Logo + Close Button -->
+        <div class="sidebar-header d-flex justify-content-between align-items-center px-3 py-2 border-bottom d-lg-none">
+           <a href="index.html" class="navbar-brand">
+            <img src="img/arcrlogo.png" alt="ARCR Logo" style="height:50px;">
+           </a>
+            <button type="button" class="close text-white" data-toggle="collapse" data-target="#navbarCollapse" aria-label="Close">
+              &times;
+           </button>
+        </div>
+        <div class="navbar-nav ml-auto py-0">
+          <a href="index.html" class="nav-item font-weight-bolder nav-link active">Home</a>
+          <a href="about.html" class="nav-item font-weight-bold nav-link">About</a>
+          <a href="service.html" class="nav-item font-weight-bold nav-link">Service</a>
+          <a href="contact.html" class="nav-item font-weight-bold nav-link">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+<!-- Navbar End -->
+
+<!-- Carousel Start -->
+<div class="container-fluid p-0">
+  <div id="header-carousel" class="carousel slide" data-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="d-block w-100" src="img/carousel1.jpg" alt="Image">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <div class="p-3 text-center" style="max-width: 800px;">
+            <h3 class="text-primary font-weight-bolder mb-md-3">Welcome to</h3>
+            <h4 class="display-3 text-white font-weight-bolder mb-md-4">ARCR INTERIORS</h4>
+            <h3 class="text-primary font-weight-bolder mb-md-3">Shaping Spaces</h3>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="img/carousel2.jpg" alt="Image">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <div class="p-3 text-center" style="max-width: 800px;">
+            <h4 class="text-primary text-uppercase font-weight-bolder mb-md-3">ARCR INTERIORS</h4>
+            <h3 class="display-3 text-white font-weight-bolder mb-md-4">Stay At Home In Peace</h3>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="img/carousel3.jpg" alt="Image">
+        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+          <div class="p-3 text-center" style="max-width: 800px;">
+            <h4 class="text-primary text-uppercase font-weight-bolder mb-md-3">ARCR INTERIORS</h4>
+            <h3 class="display-3 text-white font-weight-bolder mb-md-4">Elevating Lifestyle</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="carousel-control-prev" href="#header-carousel" data-slide="prev">
+      <div class="btn btn-primary" style="width: 45px; height: 45px;">
+        <span class="carousel-control-prev-icon mb-n2"></span>
+      </div>
+    </a>
+    <a class="carousel-control-next" href="#header-carousel" data-slide="next">
+      <div class="btn btn-primary" style="width: 45px; height: 45px;">
+        <span class="carousel-control-next-icon mb-n2"></span>
+      </div>
+    </a>
+  </div>
+</div>
+<!-- Carousel End -->
+    <div class="float-group">
+  <a href="https://wa.me/6281142457" target="_blank" class="float-btn whatsapp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="red-dot"></span>
+  </a>
+  <a href="tel:+916281142457" class="float-btn call">
+    <i class="fas fa-phone-alt"></i>
+    <span class="red-dot"></span>
+  </a>
+</div>
+
+<style>
+/* Floating buttons wrapper */
+.float-group {
+  position: fixed;
+  bottom: 20px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+}
+
+/* Common button style */
+.float-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 26px;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+/* Hover effect */
+.float-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+/* WhatsApp button */
+.float-btn.whatsapp {
+  background: #25d366;
+}
+
+/* Call button */
+.float-btn.call {
+  background: #007bff;
+}
+
+/* Red notification dot 
+.float-btn .red-dot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  height: 12px;
+  width: 12px;
+  background: red;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}*/
+</style>
+
+
+    
+    <!-- About Start -->
+    <div class="container-fluid bg-light">
+        <div class="container">
+            <div class="row">
+               <div class="col-lg-5">
+                    <div class="d-flex flex-column align-items-center justify-content-center h-100 overflow-hidden">
+                        <img src="img/h1.jpg" class="w-100 py-4 img-fluid" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-7 m-0 my-lg-5 pt-5 pb-5 pb-lg-2 pl-lg-5">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3">Learn About Us</h6>
+                    <h1 class="mb-4 section-title">We Are The Best Interior Designing Firm In Your City</h1>
+                    <p>Transform your vision into reality with ARCR Interiors. Our expert team combines modern aesthetics with practical design to create spaces that reflect your identity and elevate your everyday living.</p>
+                    <div class="row py-2">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center mb-4">
+                                <h1 class="flaticon-house font-weight-normal text-primary m-0 mr-3"></h1>
+                                <h5 class="text-truncate m-0">Project Planning</h5>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center mb-4">
+                                <h1 class="flaticon-stairs font-weight-normal text-primary m-0 mr-3"></h1>
+                                <h5 class="text-truncate m-0">Exterior & Interior</h5>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center mb-4">
+                                <h1 class="flaticon-office font-weight-normal text-primary m-0 mr-3"></h1>
+                                <h5 class="text-truncate m-0">Commercial Design</h5>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center mb-4">
+                                <h1 class="flaticon-living-room font-weight-normal text-primary m-0 mr-3"></h1>
+                                <h5 class="text-truncate m-0">Residential Design</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Services Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-6 pr-lg-5">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3">Our Awesome Services</h6>
+                    <h1 class="mb-4 section-title">Awesome Interior Designing Services For Your Home</h1>
+                    <p>At ARCR Interiors, we transform ordinary spaces into extraordinary experiences. Whether it's your home, office, or commercial area, we bring innovation to every project.</p>
+                    <a href="" class="btn btn-primary mt-3 py-2 px-4">View More</a>
+                </div>
+                <div class="col-lg-6 p-0 pt-5 pt-lg-0">
+                    <div class="owl-carousel service-carousel position-relative">
+                        <div class="d-flex flex-column text-center bg-light mx-3 p-4">
+                            <h3 class="flaticon-bedroom display-3 font-weight-normal text-primary mb-3"></h3>
+                            <h5 class="mb-3">Bedroom Design</h5>
+                            <p class="m-0">Cozy, personalized bedrooms designed for comfort and style.</p>
+                        </div>
+                        <div class="d-flex flex-column text-center bg-light mx-3 p-4">
+                            <h3 class="flaticon-kitchen display-3 font-weight-normal text-primary mb-3"></h3>
+                            <h5 class="mb-3">Kitchen Design</h5>
+                            <p class="m-0">Modern, space-efficient kitchens built for beauty and function.</p>
+                        </div>
+                        <div class="d-flex flex-column text-center bg-light mx-3 p-4">
+                            <h3 class="flaticon-bathroom display-3 font-weight-normal text-primary mb-3"></h3>
+                            <h5 class="mb-3">Bathroom Design</h5>
+                            <p class="m-0">Smart and stylish bathrooms designed for comfort.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services End -->
+
+
+    <!-- Features Start -->
+    <div class="container-fluid bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 mt-5 py-5 pr-lg-5">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3">Why Choose Us?</h6>
+                    <h1 class="mb-4 section-title">Where Innovation Meets Interior Excellence</h1>
+                    <p class="mb-4">At ARCR Interiors, we blend creativity, functionality, and quality to deliver personalized, innovative designs. With a focus on your needs, we transform spaces into beautiful, practical, and lasting experiences.</p>
+                    <ul class="list-inline">
+                        <li><h5><i class="far fa-check-square text-primary mr-3"></i>Customized designs for every client</h5></li>
+                        <li><h5><i class="far fa-check-square text-primary mr-3"></i>Affordable and transparent pricing</h5></li>
+                        <li><h5><i class="far fa-check-square text-primary mr-3"></i>On time project completion</h5></li>
+                        <li><h5><i class="far fa-check-square text-primary mr-3"></i>End-to-end interior solutions</h5></li>
+                        <li><h5><i class="far fa-check-square text-primary mr-3"></i>Experienced and friendly design team</h5></li>
+                    </ul>
+                    <a href="" class="btn btn-primary mt-3 py-2 px-4">View More</a>
+                </div>
+                <div class="col-lg-5">
+                    <div class="d-flex flex-column align-items-center justify-content-center h-100 overflow-hidden">
+                        <img src="img/h2.jpg" class="w-100 img-fluid" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features End -->
+
+
+    <!-- Projects Start -->
+    <div id="proj" class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8 col text-center mb-4">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3">Our Projects</h6>
+                    <h1 class="mb-4">Some Of Our Awesome Interior Designing Projects</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center mb-2">
+                    <ul class="list-inline mb-4" id="portfolio-flters">
+                        <li class="btn btn-outline-primary m-1 active"  data-filter="*">All</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".first">Complete</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".second">Running</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".third">Upcoming</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row mx-1 portfolio-container">
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4 px-2 portfolio-item first">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-1.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4"></h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-1.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4 px-2 portfolio-item second">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-2.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4"></h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-2.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4 px-2 portfolio-item third">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-3.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4"></h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-3.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4 px-2 portfolio-item first">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-4.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4"></h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4 px-2 portfolio-item second">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-5.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4"></h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-5.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4 px-2 portfolio-item third">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-6.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4"></h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-6.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Projects End -->
+
+
+    <!-- Team Start -->
+    <div class="container-fluid bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-sm-6">
+                    <div class="py-3 px-2 h-100 bg-primary d-flex flex-column align-items-center justify-content-center">
+                        <h6 class="text-white font-weight-normal text-uppercase mb-3">Design That Speaks</h6>
+                        <h4 class="mb-0 text-center">Your home should tell the story of who you are, and be a collection of what you love.</h4>
+                    </div>
+                </div>
+                <div class="col-md-8 col-sm-6 p-0 py-4">
+                    <div class="owl-carousel team-carousel position-relative p-0 py-4">
+                        <div class="team d-flex flex-column text-center mx-3">
+                            <div class="position-relative">
+                                <img class="img-fluid w-100" src="img/team-1.jpg" alt="">
+                                <!-- <div class="team-social d-flex align-items-center justify-content-center w-100 h-100 position-absolute">
+                                    <a class="text-center mr-2 px-0" style="width: 38px; height: 38px;" href="#"></a>
+                                    <a class="text-center mr-2 px-0" style="width: 38px; height: 38px;" href="#"></a>
+                                    <a class="text-center px-0" style="width: 38px; height: 38px;" href="#"></a>
+                                </div>-->
+                            </div>
+                            <div class="d-flex flex-column bg-secondary text-center py-3">
+                                <h5 class="text-white">Stylish Stairs</h5>
+                                <p class="m-0"></p>
+                            </div>
+                        </div>
+                        <div class="team d-flex flex-column text-center mx-3">
+                            <div class="position-relative">
+                                <img class="img-fluid w-100" src="img/team-2.jpg" alt="">
+
+                            </div>
+                            <div class="d-flex flex-column bg-secondary text-center py-3">
+                                <h5 class="text-white">Kitchen Interiors</h5>
+                                <p class="m-0"></p>
+                            </div>
+                        </div>
+                        <div class="team d-flex flex-column text-center mx-3">
+                            <div class="position-relative">
+                                <img class="img-fluid w-100" src="img/team-3.jpg" alt="">
+                                
+                            </div>
+                            <div class="d-flex flex-column bg-secondary text-center py-3">
+                                <h5 class="text-white">Elegant Hall</h5>
+                                <p class="m-0"></p>
+                            </div>
+                        </div>
+                        <div class="team d-flex flex-column text-center mx-3">
+                            <div class="position-relative">
+                                <img class="img-fluid w-100" src="img/team-4.jpg" alt="">
+                                
+                            </div>
+                            <div class="d-flex flex-column bg-secondary text-center py-3">
+                                <h5 class="text-white">Modular Kitchen</h5>
+                                <p class="m-0"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Team End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7 py-5 pr-md-5">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3 pt-5">Our Services</h6>
+                    <h1 class="mb-4 section-title">We Design. You Live.</h1>
+                    <div class="owl-carousel testimonial-carousel position-relative pb-5 mb-md-5">
+                        <div class="d-flex flex-column">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h5>Residential interiors</h5>   
+                                </div>
+                            </div>
+                            <p class="ml-2">The design team was friendly, creative, and extremely responsive. They transformed our outdated bathroom into a spa-like retreat. The quality of materials and attention to detail really stood out. We couldn’t be happier with the outcome!</p>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h5>Modular kitchens</h5>
+                                </div>
+                            </div>
+                            <p class="ml-2">What I appreciated the most was their honest pricing and commitment to timelines. No surprises or delays! The entire experience—from initial consultation to final handover—was smooth and stress-free. I highly recommend them to anyone looking for reliable interior solutions.</p>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h5>Custom furniture design</h5>
+                                </div>
+                            </div>
+                            <p class="ml-2">What I appreciated the most was their honest pricing and commitment to timelines. No surprises or delays! The entire experience—from initial consultation to final handover—was smooth and stress-free. I highly recommend them to anyone looking for reliable interior solutions.</p>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h5>Turnkey projects</h5>
+                                </div>
+                            </div>
+                            <p class="ml-2">What I appreciated the most was their honest pricing and commitment to timelines. No surprises or delays! The entire experience—from initial consultation to final handover—was smooth and stress-free. I highly recommend them to anyone looking for reliable interior solutions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="d-flex flex-column align-items-center justify-content-center h-100 overflow-hidden">
+                        <img src="img/h3.jpg" class="w-100 img-fluid" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid bg-light pt-5">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8 col text-center mb-4">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3">Our Blog</h6>
+                    <h1 class="mb-4">Read The Latest News & Articles From Our Blog</h1>
+                </div>
+            </div>
+            <div class="row pb-3">
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 mb-2">
+                        <img class="card-img-top" src="img/blog1.jpg" alt="">
+                        <div class="card-body bg-white p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <!--<a class="btn btn-primary" href=""><i class="fa fa-link"></i></a>-->
+                                <h5 class="m-0 text-truncate">Latest in Interior Design</h5>    <!--ml-3-->
+                            </div>
+                            <p>Discover what's trending in modern interiors.</p>
+                            <!--<div class="d-flex">
+                                <small class="mr-3"><i class="fa fa-user text-primary"></i> Admin</small>
+                                <small class="mr-3"><i class="fa fa-folder text-primary"></i> Web Design</small>
+                                <small class="mr-3"><i class="fa fa-comments text-primary"></i> 15</small>
+                            </div>-->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 mb-2">
+                        <img class="card-img-top" src="img/blog2.jpg" alt="">
+                        <div class="card-body bg-white p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <h5 class="m-0 text-truncate">Fresh Design Stories & Updates</h5>
+                            </div>
+                            <p>Real projects, expert tips, and latest news.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 mb-2">
+                        <img class="card-img-top" src="img/blog3.jpg" alt="">
+                        <div class="card-body bg-white p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <h5 class="m-0 text-truncate">Inspiration for Your Home</h5>
+                            </div>
+                            <p>Creative ideas to bring your dream home to life.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white py-5 px-sm-3 px-md-5">
+        <div class="row pt-5">
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Get In Touch</h4>
+                <p><i class="fa fa-map-marker-alt mr-2"></i>Kochar Apartments, Begumpet, Hyderabad, India</p>
+                <p><i class="fa fa-phone-alt mr-2"></i>+91 6281142457</p>
+                <p><i class="fa fa-envelope mr-2"></i>arcrinterior@gmail.com</p>
+                <div class="d-flex justify-content-start mt-4">
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="https://www.instagram.com/arcr_interiors"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="https://www.facebook.com/profile.php?id=61578118496785"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="https://www.instagram.com/arcr_interiors"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="https://www.instagram.com/arcr_interiors"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Quick Links</h4>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Home</a>
+                    <a class="text-white mb-2" href="about.html#loc"><i class="fa fa-angle-right mr-2"></i>About Us</a>
+                    <a class="text-white mb-2" href="service.html"><i class="fa fa-angle-right mr-2"></i>Our Services</a>
+                    <a class="text-white" href="contact.html"><i class="fa fa-angle-right mr-2"></i>Contact Us</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Popular Links</h4>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Home</a>
+                    <a class="text-white mb-2" href="about.html"><i class="fa fa-angle-right mr-2"></i>About Us</a>
+                    <a class="text-white mb-2" href="service.html"><i class="fa fa-angle-right mr-2"></i>Our Services</a>
+                    <a class="text-white" href="contact.html"><i class="fa fa-angle-right mr-2"></i>Contact Us</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Newsletter</h4>
+                <form action="">
+                    <div class="form-group">
+                        <input type="text" class="form-control border-0" placeholder="Your Name" required="required" />
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control border-0" placeholder="Your Email" required="required" />
+                    </div>
+                    <div>
+                        <button class="btn btn-lg btn-primary btn-block border-0" type="submit">Submit Now</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="container border-top border-secondary pt-5">
+            <p class="m-0 text-center text-white">
+                &copy; <a class="text-white font-weight-bold" href="#">ARCR Interiors</a>. All Rights Reserved. 
+								Designed by <a class="text-white font-weight-bold" href="https://www.gugulotre.in/">gugulotre</a>
+            </p>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <!--<a href="#" class="btn btn-lg btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>-->
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+    <script src="mail/jqBootstrapValidation.min.js"></script>
+    <!-- <script src="mail/contact.js"></script>-->
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+<script>
+(function($){
+  $(document).ready(function(){
+    var $nav = $('#navbarCollapse');
+    if (!$nav.length) return;
+
+    // ensure single overlay
+    if ($('.nav-overlay').length === 0) {
+      $('body').append('<div class="nav-overlay"></div>');
+    }
+    var $overlay = $('.nav-overlay');
+    var pendingHref = null;
+
+    // show overlay when opening
+    $nav.on('show.bs.collapse', function(){
+      $overlay.addClass('active');
+    });
+
+    // hide overlay when closing
+    $nav.on('hide.bs.collapse', function(){
+      $overlay.removeClass('active');
+    });
+
+    // clicking overlay closes sidebar
+    $overlay.on('click', function(){
+      $nav.collapse('hide');
+    });
+
+    // handle link clicks inside sidebar
+    $nav.on('click', 'a.nav-link', function(e){
+      var href = $(this).attr('href');
+
+      // if no href or anchor only (#) -> just close
+      if (!href || href === '#' || href.indexOf('javascript:') === 0) {
+        if ($(window).width() < 992) $nav.collapse('hide');
+        return;
+      }
+
+      // for external target _blank allow default
+      var target = $(this).attr('target');
+      if (target && target.toLowerCase() === '_blank') {
+        // close sidebar but let browser open the new tab
+        if ($(window).width() < 992) $nav.collapse('hide');
+        return;
+      }
+
+      // On small screens intercept navigation: close first, then navigate after hidden
+      if ($(window).width() < 992) {
+        e.preventDefault();
+        pendingHref = href;
+
+        // If it's an in-page anchor (starts with '#') and element exists, scroll after close
+        if (href.charAt(0) === '#') {
+          // close and then scroll
+          $nav.collapse('hide');
+          $nav.one('hidden.bs.collapse', function(){
+            var $target = $(href);
+            if ($target.length) {
+              $('html,body').animate({scrollTop: $target.offset().top - 70}, 400);
+            }
+            pendingHref = null;
+          });
+          return;
+        }
+
+        // normal page navigation: close then redirect
+        $nav.collapse('hide');
+      }
+    });
+
+    // after collapse is fully hidden -> perform pending navigation (if any)
+    $nav.on('hidden.bs.collapse', function(){
+      if (pendingHref) {
+        var hrefToGo = pendingHref;
+        pendingHref = null;
+        // small delay to ensure overlay removed, then navigate
+        setTimeout(function(){ window.location.href = hrefToGo; }, 20);
+      }
+    });
+
+    // cleanup when resizing to desktop
+    $(window).on('resize', function(){
+      if ($(window).width() >= 992) {
+        pendingHref = null;
+        $overlay.removeClass('active');
+        $nav.removeClass('show');
+      }
+    });
+  });
+})(jQuery);
+</script>
+
+
+</html>
